@@ -1,0 +1,38 @@
+/* The Ninth Bell — page shell. The game itself is one canvas painted as a
+   nautical chart; this file only centres it on a deep-sea backdrop. */
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background:
+    radial-gradient(1200px 700px at 50% 38%, #24555c 0%, #17363d 55%, #0d2127 100%);
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+
+#stage {
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+
+#game {
+  display: block;
+  border-radius: 10px;
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.55),
+    0 4px 18px rgba(0, 0, 0, 0.45);
+  touch-action: none;
+  cursor: pointer;
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
